@@ -4,10 +4,7 @@ Two works by Dema Rue, given freely.
 
 ## The book: No One Left to Ask
 
-A novel.
-
-- `No One Left to Ask.pdf` is the whole book.
-- `No One Left to Ask part one.mp3` is the start of the book read aloud over the song. It runs about 48 minutes and stops partway through chapter 12. The voice is a computer voice.
+A novel. `No One Left to Ask.pdf` is the whole book.
 
 A note from the book: if you are where he is in chapter 19, please tell someone today. In the United States you can call or text 988 at any hour.
 
@@ -32,7 +29,7 @@ The files:
 
 ## What you may do
 
-- **The book and the reading:** share them freely, unchanged, with credit to Dema Rue, and not for money. (CC BY-NC-ND 4.0)
+- **The book:** share it freely, unchanged, with credit to Dema Rue, and not for money. (CC BY-NC-ND 4.0)
 - **The song and sheet music:** share and remake them freely, with credit to Dema Rue, not for money, and under the same terms. (CC BY-NC-SA 4.0)
 - **The app's code:** use it for anything. (MIT)
 

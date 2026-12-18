@@ -2,7 +2,7 @@
 
 Copyright © 2026 Dema Rue.
 
-## The book and the audiobook (`No One Left to Ask.pdf`, `No One Left to Ask part one.mp3`)
+## The book (`No One Left to Ask.pdf`)
 
 Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International.
 https://creativecommons.org/licenses/by-nc-nd/4.0/

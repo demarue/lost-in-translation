@@ -5,4 +5,3 @@
 - **Sheet music drawing:** abcjs, MIT License.
 - **MP3 encoding:** lamejs, LGPL.
 - **PDF writing:** jsPDF and svg2pdf.js, MIT License.
-- **Narration voice:** Kokoro text to speech, Apache License 2.0.
