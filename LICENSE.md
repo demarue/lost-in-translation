@@ -2,17 +2,17 @@
 
 Copyright © 2026 Dema Rue.
 
-## The book and the audiobook (`book`, `audiobook`)
+## The book and the audiobook (`No One Left to Ask.pdf`, `No One Left to Ask part one.mp3`)
 
 Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International.
 https://creativecommons.org/licenses/by-nc-nd/4.0/
 
-## The song and sheet music (`music`)
+## The song and sheet music (the `Lost in Translation` MP3 files and the sheet music PDFs)
 
 Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International.
 https://creativecommons.org/licenses/by-nc-sa/4.0/
 
-## The app (`app`)
+## The app (`Lost in Translation maker.html`)
 
 The app's own code is under the MIT License:
 
